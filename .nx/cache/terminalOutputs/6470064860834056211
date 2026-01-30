@@ -1,0 +1,33 @@
+[2m> [22mnpx ts-node --project apps/api/tsconfig.json -r dotenv/config -r tsconfig-paths/register apps/api/src/main.ts
+
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +97ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +53ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrgModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:36 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTasksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +153ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +5ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTasksController {/tasks}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/audit-log}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/audit-log, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 25752  - [39m28/01/2026, 5:47:37 p.m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +15ms[39m
+API listening on http://localhost:3333
+[2026-01-28T23:51:07.048Z] user=52afba14-1969-4f00-be21-804af8f3b468 ALLOW permission_check auth reason="OK"
+[2026-01-28T23:51:07.097Z] user=52afba14-1969-4f00-be21-804af8f3b468 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-28T23:51:18.254Z] user=52afba14-1969-4f00-be21-804af8f3b468 ALLOW permission_check auth reason="OK"
+[2026-01-28T23:51:18.289Z] user=52afba14-1969-4f00-be21-804af8f3b468 ALLOW tasks_list task reason="orgIds=2"

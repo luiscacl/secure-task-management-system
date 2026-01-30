@@ -1,0 +1,24 @@
+{
+  "root": true,
+  "ignorePatterns": [
+    "**/*"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "*.ts",
+        "*.tsx",
+        "*.js",
+        "*.jsx"
+      ],
+      "parserOptions": {
+        "project": [
+          "tsconfig.base.json"
+        ]
+      },
+      "extends": [
+        "eslint:recommended"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+[2m> [22mnpx ts-node --project apps/api/tsconfig.json -r dotenv/config -r tsconfig-paths/register apps/api/src/main.ts
+
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:14 p.m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +236ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +83ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +3ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrgModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTasksModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +545ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +6ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTasksController {/tasks}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks, GET} route[39m[38;5;3m +3ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tasks/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/audit-log}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/audit-log, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 38024  - [39m29/01/2026, 10:38:15 p.m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +19ms[39m
+API listening on http://localhost:3333
+[2026-01-30T04:40:19.144Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:40:19.198Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:40:25.090Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:40:25.120Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:40:33.506Z] user=52110203-fde3-4003-a305-67a4ce696df5 DENY permission_check auth reason="Missing permission"
+[2026-01-30T04:40:34.922Z] user=52110203-fde3-4003-a305-67a4ce696df5 DENY permission_check auth reason="Missing permission"
+[2026-01-30T04:44:58.007Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:44:58.032Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:45:42.085Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:45:42.144Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_create task:05008d63-0c22-4fd9-8179-965e6b3a510e reason="OK"
+[2026-01-30T04:45:42.185Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:45:42.208Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:46:07.488Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:46:07.543Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_delete task:05008d63-0c22-4fd9-8179-965e6b3a510e reason="OK"
+[2026-01-30T04:46:07.582Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:46:07.604Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:46:43.127Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:46:43.149Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:47:10.154Z] user=52110203-fde3-4003-a305-67a4ce696df5 DENY permission_check auth reason="Missing permission"
+[2026-01-30T04:47:57.738Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:47:57.762Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 ALLOW tasks_list task reason="orgIds=1"
+[2026-01-30T04:48:16.139Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 DENY permission_check auth reason="Missing permission"
+[2026-01-30T04:48:26.324Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 DENY permission_check auth reason="Missing permission"
+[2026-01-30T04:48:47.777Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 DENY permission_check auth reason="Missing permission"
+[2026-01-30T04:49:36.948Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:49:36.978Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:49:39.567Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:49:39.597Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_update task:2bb30f72-265b-42d9-8b17-0ff8ecc639d6 reason="OK"
+[2026-01-30T04:49:41.497Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:49:41.529Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_update task:a8ffc54d-1a1c-45af-9676-a86f3e9f2df8 reason="OK"
+[2026-01-30T04:49:43.329Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:49:43.382Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_update task:2bb30f72-265b-42d9-8b17-0ff8ecc639d6 reason="OK"
+[2026-01-30T04:49:45.489Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:49:45.522Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_update task:a8ffc54d-1a1c-45af-9676-a86f3e9f2df8 reason="OK"
+[2026-01-30T04:50:08.481Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:50:08.509Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 ALLOW tasks_list task reason="orgIds=1"
+[2026-01-30T04:57:20.441Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:57:20.476Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:58:06.576Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:58:06.617Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_create task:704aa48f-c286-4bb2-87f1-543fb0181cfd reason="OK"
+[2026-01-30T04:58:06.653Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:58:06.672Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:58:38.940Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:58:38.998Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_update task:704aa48f-c286-4bb2-87f1-543fb0181cfd reason="OK"
+[2026-01-30T04:58:39.046Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:58:39.069Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T04:58:52.155Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:58:52.204Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_delete task:704aa48f-c286-4bb2-87f1-543fb0181cfd reason="OK"
+[2026-01-30T04:58:52.284Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T04:58:52.308Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:01:33.624Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:01:33.652Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:02:32.333Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:02:32.374Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_create task:1bef902e-2b7b-46b7-a722-0ac2e3c6f537 reason="OK"
+[2026-01-30T05:02:32.421Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:02:32.442Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:02:57.018Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:02:57.063Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_update task:1bef902e-2b7b-46b7-a722-0ac2e3c6f537 reason="OK"
+[2026-01-30T05:02:57.114Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:02:57.141Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:03:06.666Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:03:06.707Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW task_delete task:1bef902e-2b7b-46b7-a722-0ac2e3c6f537 reason="OK"
+[2026-01-30T05:03:06.786Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:03:06.806Z] user=6b11576f-0ccd-4e35-811d-a20142d59e50 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:03:28.692Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:03:28.717Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:03:57.262Z] user=52110203-fde3-4003-a305-67a4ce696df5 DENY permission_check auth reason="Missing permission"
+[2026-01-30T05:04:09.876Z] user=52110203-fde3-4003-a305-67a4ce696df5 DENY permission_check auth reason="Missing permission"
+[2026-01-30T05:04:23.143Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:04:23.188Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW task_delete task:a8ffc54d-1a1c-45af-9676-a86f3e9f2df8 reason="OK"
+[2026-01-30T05:04:23.227Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:04:23.250Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:04:36.510Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:04:36.558Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW task_create task:3d6918a0-ecb2-4c82-9a95-82aec93ebad6 reason="OK"
+[2026-01-30T05:04:36.604Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:04:36.629Z] user=52110203-fde3-4003-a305-67a4ce696df5 ALLOW tasks_list task reason="orgIds=2"
+[2026-01-30T05:05:01.832Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 ALLOW permission_check auth reason="OK"
+[2026-01-30T05:05:01.856Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 ALLOW tasks_list task reason="orgIds=1"
+[2026-01-30T05:05:24.000Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 DENY permission_check auth reason="Missing permission"
+[2026-01-30T05:05:33.559Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 DENY permission_check auth reason="Missing permission"
+[2026-01-30T05:05:44.429Z] user=290b895a-0da3-45fd-ad77-9b6e85489865 DENY permission_check auth reason="Missing permission"
+^C^C

@@ -1,0 +1,32 @@
+{
+  "run": {
+    "command": "nx run-many -t serve --projects=api,dashboard --parallel",
+    "startTime": "2026-01-30T04:37:14.634Z",
+    "endTime": "2026-01-30T05:11:40.269Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "api:serve",
+      "target": "serve",
+      "projectName": "api",
+      "hash": "5832043504017855115",
+      "startTime": "2026-01-30T04:37:14.733Z",
+      "endTime": "2026-01-30T05:11:40.250Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    },
+    {
+      "taskId": "dashboard:serve",
+      "target": "serve",
+      "projectName": "dashboard",
+      "hash": "14037117386355252789",
+      "startTime": "2026-01-30T04:37:14.733Z",
+      "endTime": "2026-01-30T05:11:40.268Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 1
+    }
+  ]
+}
